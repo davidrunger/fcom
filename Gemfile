@@ -12,7 +12,6 @@ gemspec
 group :development, :test do
   gem 'bundler', require: false
   gem 'pry'
-  gem 'pry-byebug', github: 'davidrunger/pry-byebug'
   gem 'rake', require: false
   gem 'rspec', require: false
   gem 'rubocop', require: false
